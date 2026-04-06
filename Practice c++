@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int Even(int arr[], int size, int x){
+    int count = 0;
+
+    for(int i = 0; i < size; i++){
+        if(arr[i] % 2 == 0 && arr[i] > x){
+            count++;
+        }
+    }
+
+    return count;
+}
+
+int main(){
+    int numbers[5] = {5, 8, 20, 10, 11};
+
+    cout << Even(numbers, 5, 7);
+
+    return 0;
+}
